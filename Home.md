@@ -8,17 +8,17 @@ Overarching Theme:
 * Individuals can use the app to discuss the topic and to see real time changes
 
 
-[The discussion:]()
+* [The discussion:]()
 	An online place to discuss the topic.
-[User Types:]()
+* [User Types:]()
 	Accommodate all types of users.
-[Knowledge Check:]()
+* [Knowledge Check:]()
 	Passing a knowledge check allows users to vote.
-[The Poll]()
+* [The Poll]()
 	The question that is being asked of the residents.
-[User Reporting:]()
+* [User Reporting:]()
 	Show data about the users.
-[Canvassing:]()
+* [Canvassing:]()
 	Users should have a page of questions to ask to start the discussion and take a straw poll.
 	
-[Development Pathway]()
+* [Development Pathway]()
