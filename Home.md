@@ -8,7 +8,7 @@ Overarching Theme:
 * Individuals can use the app to discuss the topic and to see real time changes
 
 User Stories:
-* [The discussion:]()
+* [The discussion:](https://github.com/GeorgeRay/Comhumus/wiki/The-Discussion)
 	An online place to discuss the topic.
 * [User Types:]()
 	Accommodate all types of users.
