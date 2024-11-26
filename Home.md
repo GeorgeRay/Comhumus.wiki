@@ -7,7 +7,7 @@ Overarching Theme:
 * Residents can see how a decision was made
 * Individuals can use the app to discuss the topic and to see real time changes
 
-
+User Stories:
 * [The discussion:]()
 	An online place to discuss the topic.
 * [User Types:]()
