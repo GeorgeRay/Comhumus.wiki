@@ -1,5 +1,6 @@
 Welcome to the Comhumus wiki!
-Be able to bring visibility to public discussion to come to a commonly accepted solution.
+
+Bring visibility to public discussion to come to a commonly accepted solution.
 
 Overarching Theme:
 * Give residents a place to discuss and affect the outcome of public issues
