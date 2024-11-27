@@ -2,13 +2,13 @@ Welcome to the Comhumus wiki!
 
 Bring visibility to public discussion to come to a commonly accepted solution.
 
-Overarching Theme:
+# Overarching Theme:
 * Give residents a place to discuss and affect the outcome of public issues
 * Public - All users are known and verified. This is the public square.
 * Residents can see how a decision was made
 * Individuals can use the app to discuss the topic and to see real time changes
 
-User Stories:
+# User Stories:
 * [The discussion:](https://github.com/GeorgeRay/Comhumus/wiki/The-Discussion)
 	An online place to discuss the topic.
 * [User Types:]()
