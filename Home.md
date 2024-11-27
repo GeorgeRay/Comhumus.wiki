@@ -4,9 +4,8 @@ The Latin root word for "common" is communis, which also means "of the community
 
 The Latin word humus means "earth" or "ground". It can also refer to the organic components of soil, which are created by mixing yard waste and plant food products and allowing them to decompose into compost.
 
-Bring visibility to public discussion to come to a commonly accepted solution.
-
 # Overarching Theme:
+Bring visibility to public discussion to come to a commonly accepted solution.
 * Give residents a place to discuss and affect the outcome of public issues
 * Public - All users are known and verified. This is the public square.
 * Residents can see how a decision was made
