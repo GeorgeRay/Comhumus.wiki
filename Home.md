@@ -1,4 +1,8 @@
-Welcome to the Comhumus wiki!
+**Comhumus** is an amalgamation of that Latin words **communis** and **humus**. The hope is to create place where we can find a common ground to grow both as a community and individuals.
+
+The Latin root word for "common" is communis, which also means "of the community". The word "communicare" comes from the root communis and means "to make common" or "to share".
+
+The Latin word humus means "earth" or "ground". It can also refer to the organic components of soil, which are created by mixing yard waste and plant food products and allowing them to decompose into compost.
 
 Bring visibility to public discussion to come to a commonly accepted solution.
 
